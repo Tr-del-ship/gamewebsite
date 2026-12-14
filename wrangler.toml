@@ -1,0 +1,6 @@
+name = "baseplate-fighting-games"
+main = "worker.js"
+compatibility_date = "2026-12-14"
+
+[[kv_namespaces]]
+binding = "SITE_KV"
